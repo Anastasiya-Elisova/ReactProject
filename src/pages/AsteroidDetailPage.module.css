@@ -1,0 +1,115 @@
+.container {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+.backBtn {
+    background: none;
+    border: none;
+    font-size: 24px;
+    cursor: pointer;
+    color: #ff9900;
+    margin-bottom: 20px;
+}
+
+.backBtn:hover {
+    color: #ff5c33;
+}
+
+.header {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.badge {
+    color: #333;
+    font-size: 14px;
+    margin: 10px 0;
+}
+
+.danger {
+    display: inline-block;
+    padding: 5px 15px;
+    border-radius: 20px;
+    font-weight: bold;
+}
+
+.dangerous {
+    background-color: #ff4444;
+    color: white;
+}
+
+.safe {
+    background-color: #4CAF50;
+    color: white;
+}
+
+.info {
+    background: #f5f5f5;
+    padding: 20px;
+    border-radius: 10px;
+    margin-bottom: 30px;
+    border: 2px solid #333;
+}
+
+.row {
+    display: flex;
+    justify-content: space-between;
+    padding: 10px 0;
+    border-bottom: 1px solid #ddd;
+}
+
+.row:last-child {
+    border-bottom: none;
+}
+
+.label {
+    font-weight: bold;
+    color: #333;
+}
+
+.approaches {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    margin-top: 20px;
+}
+
+.approachCard {
+    background: #ffffff;
+    padding: 15px;
+    border-radius: 8px;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 10px;
+    border: 2px solid #333;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.approachDate {
+    grid-column: span 2;
+    color: #0066cc;
+    font-size: 18px;
+    margin-bottom: 10px;
+    font-weight: bold;
+    border-bottom: 1px solid #ddd;
+    padding-bottom: 5px;
+}
+
+.detail {
+    display: flex;
+    justify-content: space-between;
+    padding: 5px 0;
+}
+
+.detail span:first-child {
+    color: #555;
+    font-weight: 500;
+}
+
+.detail span:last-child {
+    color: #000;
+    font-weight: bold;
+}
+
